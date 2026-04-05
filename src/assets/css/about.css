@@ -1,0 +1,118 @@
+.about-section {
+    padding: 4rem 1rem;
+    background-color: #f9f9ff;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .about-section .container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1200px;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+  
+  .about-image img {
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-text {
+    flex: 1;
+    max-width: 600px;
+  }
+  
+  .about-text .subtitle {
+    color: #00b894;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #2d3436;
+  }
+  
+  .about-text p {
+    font-size: 1rem;
+    color: #636e72;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  
+  .btn-whatsapp {
+    display: inline-block;
+    background-color: #00b894;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(0, 184, 148, 0.3);
+  }
+  
+  .btn-whatsapp:hover {
+    background-color: #019875;
+    transform: translateY(-2px);
+  }
+  
+  .button {
+    height: auto; /* Ajusta altura automática */
+    min-height: 50px;
+    padding: 12px 24px;
+    width: auto; /* Ancho automático según contenido */
+    position: relative;
+    background-color: transparent;
+    cursor: pointer;
+    border: 2px solid #252525;
+    overflow: hidden;
+    border-radius: 30px;
+    color: #333;
+    transition: all 0.5s ease-in-out;
+    font-family: inherit;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    white-space: nowrap;
+  }
+  
+  .btn-txt {
+    z-index: 1;
+    font-weight: 700;
+    letter-spacing: 1.5px; /* Menor espaciado */
+    padding: 0 5px;
+  }
+  
+  .type1::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    transition: all 0.5s ease-in-out;
+    background-color: #333;
+    border-radius: 30px;
+    visibility: hidden;
+    height: 10px;
+    width: 10px;
+    z-index: -1;
+  }
+  
+  .button:hover {
+    box-shadow: 1px 1px 200px #252525;
+    color: #fff;
+    border: none;
+  }
+  
+  .type1:hover::after {
+    visibility: visible;
+    transform: scale(100) translateX(2px);
+  }
+  
